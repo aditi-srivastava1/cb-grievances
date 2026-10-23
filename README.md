@@ -17,7 +17,7 @@ Built with **Java, Spring Boot, Spring Security, Thymeleaf, MySQL and Bootstrap*
 ## Features
 
 **Resident**
-- Register with a JNU email and log in
+- Register with the university email and log in
 - File a complaint with a category, description and optional photo
 - See all their complaints and current status
 - Get a bell notification and an email when a complaint is resolved
@@ -110,7 +110,7 @@ src/main/resources/
 ## Database
 
 ```
-residents     (id, jnu_id, name, password, wing, room_number)
+residents     (id, university_id, name, password, wing, room_number)
 wardens       (id, username, name, password, wing)
 complaints    (id, category, description, wing, date_filed, status, photo_file_name, resident_id)
 feedbacks     (id, star_rating, comment, complaint_id)
